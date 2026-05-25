@@ -1,0 +1,8 @@
+{
+    "name": "dbhandler-service",
+    "version": "1.0.480",
+    "private": false,
+    "environment": "production",
+    "build_id": 793,
+    "allow_public_access": true
+}
